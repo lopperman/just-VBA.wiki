@@ -1,13 +1,10 @@
-# VBA Library - MAC and PC Compatible 
+### VBA Library - MAC and PC Compatible 
 
 The purpose of this repository, it's sole reason for being here, is to share knowledge and techniques with other, and incorporate feedback into new feature and optimizations.
 
 I've experimented create some custom frameworks and tools, and am open to discussion about them. If anyone would like to collaborate on this repo, Please message me in the discussions area.
 
-
-Here's some images to enterain you while I get documentation put together for the pbPackage framework, which I just push up today. 
-
-## [pbPackage Page](https://github.com/lopperman/VBA-pbUtil/wiki/pbPackage-Overview)
+## [Click to View pbPackage Object Model](https://github.com/lopperman/VBA-pbUtil/wiki/pbPackage-Overview)
 
 Part of a custom framework that enables:
 1. **Running Code** - When, and Where
