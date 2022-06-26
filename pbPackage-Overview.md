@@ -14,7 +14,7 @@ ABOUT pbPackage
 ### OnErrCancelNav
         Get OnErrCancelNav() As Boolean
         Let OnErrCancelNav(vl As Boolean)
-If set to True (Default = False), any navigation to other Worksheets is cancelled.
+If set to True __(Default = False)__, any navigation to other Worksheets is cancelled if an error occurs.
 
 ***
 ###  ErrorSheet
