@@ -10,9 +10,9 @@ ABOUT pbPackage
 ### ActionType
 
     Let ActionType(InitAction As InitActionEnum)
+    Get ActionType() As InitActionEnum
 
 
-    Get 'ActionType() As InitActionEnum'
 
 
 Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
