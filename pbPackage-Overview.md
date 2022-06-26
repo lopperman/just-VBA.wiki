@@ -11,6 +11,10 @@ ABOUT pbPackage
         Get ButtonName() As String
 
 ***
+### OnErrCancelNav
+        Public Property Get OnErrCancelNav() As Boolean
+        Public Property Let OnErrCancelNav(vl As Boolean)
+***
 ###  ErrorSheet
         Get ErrorSheet() As Worksheet
 ***
