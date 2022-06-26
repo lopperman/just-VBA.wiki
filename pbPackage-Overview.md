@@ -8,6 +8,7 @@ ABOUT pbPackage
 ## Object Model **Properties**
 ***
 ### ActionType
+
 'Let ActionType(InitAction As InitActionEnum)`
 
 
