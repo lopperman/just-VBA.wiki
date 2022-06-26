@@ -26,6 +26,31 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
     `Private Const CanRunReqAction As Boolean = True`
 2. You code written that returns a boolean (TRUE) if successful that can be called from within the `RunRequiredAction` Function.  _(See ObjectModel **Functions** for more details)_.
 
+#### CanHideSource
+`Public Property Get CanHideSource() As Boolean`
+
+`Public Property Let CanHideSource(vl As Boolean)`
+
+By default, this property is set to True. If True, and part of the pack includes navigating to a different worksheet, the `SourceSheet` will be hidden after the `Target` worksheet is activated.
+
+#### CanHideSource
+
+`Public Property Get ReturnResult() As Boolean`
+
+`Public Property Let ReturnResult(rtRslt As Boolean)`
+
+Code can be executed as part of a package. There are 2 'types' of code a package can execute:  
+1. A Public Sub/Function that is defined in a public module.  **A Return Value is NOT availabe on this type of call**
+
+1.1 sdf
+
+
+Public Property Let PackageResult(rslt As Variant)
+Public Property Get PackageResult() As Variant
+
+Public Property Get IgnoreCleanup() As Boolean
+Public Property Let IgnoreCleanup(ignore As Boolean)
+
 
 
 
