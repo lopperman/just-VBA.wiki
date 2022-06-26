@@ -7,40 +7,37 @@ ABOUT pbPackage
 ***
 ## Object Model **Properties**
 ***
-### Property ButtonName
+###  ButtonName
         Get ButtonName() As String
 
 ***
-### Property ErrorSheet
+###  ErrorSheet
         Get ErrorSheet() As Worksheet
 ***
-
-### Function SetSourceSheet(srcSheet As Worksheet)
-
-### Property PackageCreated
+###  PackageCreated
         Get PackageCreated() As Date
 
 ***
-### Property RestoreDefaultState
+###  RestoreDefaultState
         Get RestoreDefaultState() As Boolean
         Let RestoreDefaultState(restDefault As Boolean)
 ***
-### Property RunTimeSeconds
+###  RunTimeSeconds
         Get RunTimeSeconds() as Double
 
 ***
-### Property IsManaged
+###  IsManaged
         Get IsManaged() As Boolean
 
 ***
-### Property ActionType
+###  ActionType
 
         Let ActionType(InitAction As InitActionEnum)
         Get ActionType() As InitActionEnum
 
 Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
 ***
-### Property BypassRequiredAction
+###  BypassRequiredAction
 
         Get BypassRequiredAction() As Boolean
         Let BypassRequiredAction(byPassReqActn As Boolean)
@@ -52,14 +49,14 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
 
 2. You code written that returns a boolean (TRUE) if successful that can be called from within the `[RunRequiredAction](#RunRequiredAction)` Function.
 ***
-### Property CanHideSource
+###  CanHideSource
 
         Get CanHideSource() As Boolean
         Let CanHideSource(vl As Boolean)
 
 By default, this property is set to True. If True, and part of the pack includes navigating to a different worksheet, the `SourceSheet` will be hidden after the `Target` worksheet is activated.
 ***
-### Property ReturnResult
+###  ReturnResult
 _See Also [ExecuteCallByName](#ExecuteCallByName)_
 
         Get ReturnResult() As Boolean
@@ -75,57 +72,60 @@ Code can be executed as part of a package. There are 2 'types' of code a package
     2.1 For example if you have a private class called `Invoicer` and that is avaialable through a Public Property in a public module called `myInvoicer` then `myInvoicer` can be used as the 'call' object, and a Function/Sub in the `Invoicer` class can bee the call 'method name'
     2.2 If the Method being called is a Function, then the result of the call _can be_ stored in this `PackageResult` property if this (`ReturnResult`) property is set to True. 
 ***
-### Property PackageResult
+###  PackageResult
 
         Get PackageResult() As Variant
 ***
-### Property Target 
+###  Target 
         Get Target() As Worksheet 
 
 ***
-### Property FailedPackage
+###  FailedPackage
         Get FailedPackage() As Boolean
 ***
-### Property TargetSheet
+###  TargetSheet
         Get TargetSheet() As Worksheet
 
 ***
-### Property IgnoreCleanup
+###  IgnoreCleanup
         Get IgnoreCleanup() As Boolean
         Let IgnoreCleanup(ignore As Boolean)
 ***
-### Property ProtectTargetSheet
+###  ProtectTargetSheet
         Get ProtectTargetSheet() As Boolean
         Let ProtectTargetSheet(protTarget As Boolean)
 ***
 ## Object Model **Functions**
 ***
-### Function ExecuteCallByName
+###  ExecuteCallByName
         Function ExecuteCallByName() As Boolean
 
 ***
-### Function RunRequiredAction
+###  RunRequiredAction
         Function RunRequiredAction
 
 ***
-### Function ModifyExecutionState(adjust
+###  ModifyExecutionState(adjust
         Function ModifyExecutionState(adjust As ModifySuspendState)
 ***
-### Function UnprotectSheets
+###  UnprotectSheets
         Function UnprotectSheets(ParamArray unprotSheets() As Variant)
 ***
-### Function OnErrorRedirect
+###  OnErrorRedirect
 
         Function OnErrorRedirect(ErrorSheet As Worksheet)
 
 ***
-### Function SetTargetSheet
+###  SetTargetSheet
         Function SetTargetSheet(tarSheet As Worksheet)
 ***
-### Function SetManager
+###  SetManager
 **For my Reddit Friends, You'll have to wait a bit before I provide my Package Manager :-)**
 
         Function SetManager(pkgMgr As Object)
+***
+### SetSourceSheet
+        Function SetSourceSheet(srcSheet As Worksheet)
 ***
 
 
