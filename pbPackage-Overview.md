@@ -7,33 +7,40 @@ ABOUT pbPackage
 ***
 ## Object Model **Properties**
 ***
-### Get ButtonName() As String
+### Property ButtonName
+        Get ButtonName() As String
 
 ***
-### Get PackageCreated() As Date
+### Property ErrorSheet
+        Get ErrorSheet() As Worksheet
+***
+
+### Function SetSourceSheet(srcSheet As Worksheet)
+
+### Property PackageCreated
+        Get PackageCreated() As Date
 
 ***
-### RestoreDefaultState
+### Property RestoreDefaultState
         Get RestoreDefaultState() As Boolean
         Let RestoreDefaultState(restDefault As Boolean)
 ***
-
-
-
-### Get RunTimeSeconds()
+### Property RunTimeSeconds
+        Get RunTimeSeconds() as Double
 
 ***
-### IsManaged() As Boolean
+### Property IsManaged
+        Get IsManaged() As Boolean
 
 ***
-### ActionType
+### Property ActionType
 
         Let ActionType(InitAction As InitActionEnum)
         Get ActionType() As InitActionEnum
 
 Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
 ***
-### BypassRequiredAction
+### Property BypassRequiredAction
 
         Get BypassRequiredAction() As Boolean
         Let BypassRequiredAction(byPassReqActn As Boolean)
@@ -45,14 +52,14 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
 
 2. You code written that returns a boolean (TRUE) if successful that can be called from within the `[RunRequiredAction](#RunRequiredAction)` Function.
 ***
-### CanHideSource
+### Property CanHideSource
 
         Get CanHideSource() As Boolean
         Let CanHideSource(vl As Boolean)
 
 By default, this property is set to True. If True, and part of the pack includes navigating to a different worksheet, the `SourceSheet` will be hidden after the `Target` worksheet is activated.
 ***
-### **ReturnResult**
+### Property ReturnResult
 _See Also [ExecuteCallByName](#ExecuteCallByName)_
 
         Get ReturnResult() As Boolean
@@ -72,56 +79,53 @@ Code can be executed as part of a package. There are 2 'types' of code a package
 
         Get PackageResult() As Variant
 ***
-### Target 
+### Property Target 
         Get Target() As Worksheet 
 
 ***
 ### Property FailedPackage
-        Property Get FailedPackage() As Boolean
+        Get FailedPackage() As Boolean
 ***
 ### Property TargetSheet
         Get TargetSheet() As Worksheet
 
 ***
-### IgnoreCleanup
+### Property IgnoreCleanup
         Get IgnoreCleanup() As Boolean
         Let IgnoreCleanup(ignore As Boolean)
 ***
-### ProtectTargetSheet()
+### Property ProtectTargetSheet
         Get ProtectTargetSheet() As Boolean
         Let ProtectTargetSheet(protTarget As Boolean)
 ***
 ## Object Model **Functions**
 ***
-### ExecuteCallByName
+### Function ExecuteCallByName
         Function ExecuteCallByName() As Boolean
 
 ***
 ### Function RunRequiredAction
+        Function RunRequiredAction
 
 ***
-### Function ModifyExecutionState(adjust As ModifySuspendState)
+### Function ModifyExecutionState(adjust
+        Function ModifyExecutionState(adjust As ModifySuspendState)
+***
+### Function UnprotectSheets
+        Function UnprotectSheets(ParamArray unprotSheets() As Variant)
+***
+### Function OnErrorRedirect
+
+        Function OnErrorRedirect(ErrorSheet As Worksheet)
 
 ***
-### UnprotectSheets(ParamArray unprotSheets() As Variant)
-
+### Function SetTargetSheet
+        Function SetTargetSheet(tarSheet As Worksheet)
 ***
-### OnErrorRedirect
-         OnErrorRedirect(ErrorSheet As Worksheet)
-
-***
-### ErrorSheet
-        Get ErrorSheet() As Worksheet
-
-### Function SetSourceSheet(srcSheet As Worksheet)
-
-***
-### Function SetTargetSheet(tarSheet As Worksheet)
-
-***
-### Function SetManager(pkgMgr As Object)
+### Function SetManager
 **For my Reddit Friends, You'll have to wait a bit before I provide my Package Manager :-)**
 
+        Function SetManager(pkgMgr As Object)
 ***
 
 
