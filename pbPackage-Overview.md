@@ -12,36 +12,32 @@ ABOUT pbPackage
         Let ActionType(InitAction As InitActionEnum)
         Get ActionType() As InitActionEnum
 
-
-
-
 Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
 ***
 ### BypassRequiredAction
 
-    `Get BypassRequiredAction() As Boolean`
-
-    `Let BypassRequiredAction(byPassReqActn As Boolean)`
+        Get BypassRequiredAction() As Boolean
+        Let BypassRequiredAction(byPassReqActn As Boolean)
 
 **NOTE: **_Using the 'BypassRequireidAction' is ignored unless both the following are true:_
 1. You have set the value of this Private Const in the pbPackage class equal to True:
 
-    `Private Const CanRunReqAction As Boolean = True`
+    Private Const CanRunReqAction As Boolean = True
+
 2. You code written that returns a boolean (TRUE) if successful that can be called from within the `[RunRequiredAction](#RunRequiredAction)` Function.
 ***
 ### CanHideSource
-    `Get CanHideSource() As Boolean`
 
-    `Let CanHideSource(vl As Boolean)`
+        Get CanHideSource() As Boolean
+        Let CanHideSource(vl As Boolean)
 
 By default, this property is set to True. If True, and part of the pack includes navigating to a different worksheet, the `SourceSheet` will be hidden after the `Target` worksheet is activated.
 ***
 ### **ReturnResult**
 _See Also [ExecuteCallByName](#ExecuteCallByName)_
 
-`Public Property Get ReturnResult() As Boolean`
-
-`Public Property Let ReturnResult(rtRslt As Boolean)`
+        Public Property Get ReturnResult() As Boolean
+        Public Property Let ReturnResult(rtRslt As Boolean)
 
 Code can be executed as part of a package. There are 2 'types' of code a package can execute:  
 1. A Public Sub/Function that is defined in a public module.  
