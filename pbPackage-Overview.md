@@ -49,9 +49,10 @@ Code can be executed as part of a package. There are 2 'types' of code a package
     2.1 For example if you have a private class called `Invoicer` and that is avaialable through a Public Property in a public module called `myInvoicer` then `myInvoicer` can be used as the 'call' object, and a Function/Sub in the `Invoicer` class can bee the call 'method name'
     2.2 If the Method being called is a Function, then the result of the call _can be_ stored in this `PackageResult` property if this (`ReturnResult`) property is set to True. 
 ***
-
+### PackageResult
 
 Public Property Let PackageResult(rslt As Variant)
+
 Public Property Get PackageResult() As Variant
 
 Public Property Get IgnoreCleanup() As Boolean
