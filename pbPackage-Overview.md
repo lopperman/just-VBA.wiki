@@ -24,7 +24,7 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
 1. You have set the value of this Private Const in the pbPackage class equal to True:
 
     `Private Const CanRunReqAction As Boolean = True`
-2. You code written that returns a boolean (TRUE) if successful that can be called from within the `RunRequiredAction` Function.  See ObjectModel **Functions** for more details.
+2. You code written that returns a boolean (TRUE) if successful that can be called from within the `RunRequiredAction` Function.  _(See ObjectModel **Functions** for more details)_.
 
 
 
