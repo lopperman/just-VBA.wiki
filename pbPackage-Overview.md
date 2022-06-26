@@ -40,9 +40,14 @@ By default, this property is set to True. If True, and part of the pack includes
 `Public Property Let ReturnResult(rtRslt As Boolean)`
 
 Code can be executed as part of a package. There are 2 'types' of code a package can execute:  
-1. A Public Sub/Function that is defined in a public module.  **A Return Value is NOT availabe on this type of call**
+1. A Public Sub/Function that is defined in a public module.  
 
-1.1 sdf
+    1.1 **A Return Value is NOT availabe on this type of call**
+
+2. A Public Sub/Function that is defined in an private class and that object is available at the time the package is configured.
+
+    2.1 For example if you have a private class called `Invoicer` and that is avaialable through a Public Property in a public module called `myInvoicer` then `myInvoicer` can be used as the 'call' object, and a Function/Sub in the `Invoicer` class can bee the call 'method name'
+    2.2 If the Method being called is a Function, then the result of the call _can be_ stored in this `PackageResult` property if this (`ReturnResult`) property is set to True. 
 
 
 Public Property Let PackageResult(rslt As Variant)
