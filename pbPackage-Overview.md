@@ -13,7 +13,7 @@ ABOUT pbPackage
 `Public Property Get ActionType() As InitActionEnum`
 
 Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
-
+***
 ### BypassRequiredAction
 
 `Public Property Get BypassRequiredAction() As Boolean`
@@ -25,14 +25,14 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
 
     `Private Const CanRunReqAction As Boolean = True`
 2. You code written that returns a boolean (TRUE) if successful that can be called from within the `RunRequiredAction` Function.  _(See ObjectModel **Functions** for more details)_.
-
+***
 ### CanHideSource
 `Public Property Get CanHideSource() As Boolean`
 
 `Public Property Let CanHideSource(vl As Boolean)`
 
 By default, this property is set to True. If True, and part of the pack includes navigating to a different worksheet, the `SourceSheet` will be hidden after the `Target` worksheet is activated.
-
+***
 ### **ReturnResult**
 
 `Public Property Get ReturnResult() As Boolean`
@@ -48,6 +48,7 @@ Code can be executed as part of a package. There are 2 'types' of code a package
 
     2.1 For example if you have a private class called `Invoicer` and that is avaialable through a Public Property in a public module called `myInvoicer` then `myInvoicer` can be used as the 'call' object, and a Function/Sub in the `Invoicer` class can bee the call 'method name'
     2.2 If the Method being called is a Function, then the result of the call _can be_ stored in this `PackageResult` property if this (`ReturnResult`) property is set to True. 
+***
 
 
 Public Property Let PackageResult(rslt As Variant)
