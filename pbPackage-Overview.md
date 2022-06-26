@@ -1,20 +1,20 @@
 ![](https://github.com/lopperman/VBA-pbUtil/blob/main/pbPackage/wikiBanner.png)
-## pbPackage Help
+# pbPackage Help
 ***
 
 ABOUT pbPackage
 
 ***
-### Object Model **Properties**
+## Object Model **Properties**
 ***
-#### ActionType
+### ActionType
 `Public Property Let ActionType(InitAction As InitActionEnum)`
 
 `Public Property Get ActionType() As InitActionEnum`
 
 Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
 
-#### BypassRequiredAction
+### BypassRequiredAction
 
 `Public Property Get BypassRequiredAction() As Boolean`
 
@@ -26,14 +26,14 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
     `Private Const CanRunReqAction As Boolean = True`
 2. You code written that returns a boolean (TRUE) if successful that can be called from within the `RunRequiredAction` Function.  _(See ObjectModel **Functions** for more details)_.
 
-#### CanHideSource
+### CanHideSource
 `Public Property Get CanHideSource() As Boolean`
 
 `Public Property Let CanHideSource(vl As Boolean)`
 
 By default, this property is set to True. If True, and part of the pack includes navigating to a different worksheet, the `SourceSheet` will be hidden after the `Target` worksheet is activated.
 
-#### CanHideSource
+### **ReturnResult**
 
 `Public Property Get ReturnResult() As Boolean`
 
