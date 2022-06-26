@@ -12,4 +12,11 @@ ABOUT pbPackage
 
 `Public Property Get ActionType() As InitActionEnum`
 
-`The Code`
+Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
+
+#### BypassRequiredActions
+
+`Public Property Get BypassRequiredAction() As Boolean`
+
+`Public Property Let BypassRequiredAction(byPassReqActn As Boolean)`
+
