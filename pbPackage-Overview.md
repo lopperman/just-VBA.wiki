@@ -7,6 +7,25 @@ ABOUT pbPackage
 ***
 ## Object Model **Properties**
 ***
+### Get ButtonName() As String
+
+***
+### Get PackageCreated() As Date
+
+***
+### RestoreDefaultState
+        Get RestoreDefaultState() As Boolean
+        Let RestoreDefaultState(restDefault As Boolean)
+***
+
+
+
+### Get RunTimeSeconds()
+
+***
+### IsManaged() As Boolean
+
+***
 ### ActionType
 
         Let ActionType(InitAction As InitActionEnum)
@@ -49,16 +68,18 @@ Code can be executed as part of a package. There are 2 'types' of code a package
     2.1 For example if you have a private class called `Invoicer` and that is avaialable through a Public Property in a public module called `myInvoicer` then `myInvoicer` can be used as the 'call' object, and a Function/Sub in the `Invoicer` class can bee the call 'method name'
     2.2 If the Method being called is a Function, then the result of the call _can be_ stored in this `PackageResult` property if this (`ReturnResult`) property is set to True. 
 ***
-### PackageResult
+### Property PackageResult
 
-        Let PackageResult(rslt As Variant)
         Get PackageResult() As Variant
 ***
 ### Target 
         Get Target() As Worksheet 
 
 ***
-### TargetSheet
+### Property FailedPackage
+        Property Get FailedPackage() As Boolean
+***
+### Property TargetSheet
         Get TargetSheet() As Worksheet
 
 ***
@@ -67,7 +88,8 @@ Code can be executed as part of a package. There are 2 'types' of code a package
         Let IgnoreCleanup(ignore As Boolean)
 ***
 ### ProtectTargetSheet()
-         Get ProtectTargetSheet() As Boolean
+        Get ProtectTargetSheet() As Boolean
+        Let ProtectTargetSheet(protTarget As Boolean)
 ***
 ## Object Model **Functions**
 ***
@@ -75,7 +97,10 @@ Code can be executed as part of a package. There are 2 'types' of code a package
         Function ExecuteCallByName() As Boolean
 
 ***
-### RunRequiredAction
+### Function RunRequiredAction
+
+***
+### Function ModifyExecutionState(adjust As ModifySuspendState)
 
 ***
 ### UnprotectSheets(ParamArray unprotSheets() As Variant)
@@ -92,6 +117,10 @@ Code can be executed as part of a package. There are 2 'types' of code a package
 
 ***
 ### Function SetTargetSheet(tarSheet As Worksheet)
+
+***
+### Function SetManager(pkgMgr As Object)
+**For my Reddit Friends, You'll have to wait a bit before I provide my Package Manager :-)**
 
 ***
 
