@@ -1,4 +1,4 @@
-![](https://github.com/lopperman/VBA-pbUtil/blob/main/pbPackage/wikiBanner.png)
+``![](https://github.com/lopperman/VBA-pbUtil/blob/main/pbPackage/wikiBanner.png)
 # pbPackage Help
 ***
 
@@ -8,8 +8,8 @@ ABOUT pbPackage
 ## Object Model **Properties**
 ***
 ### ActionType
+'Let ActionType(InitAction As InitActionEnum)`
 
-    Let `ActionType(InitAction As InitActionEnum)`
 
     Get 'ActionType() As InitActionEnum'
 
