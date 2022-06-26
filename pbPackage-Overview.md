@@ -24,7 +24,7 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
 1. You have set the value of this Private Const in the pbPackage class equal to True:
 
     `Private Const CanRunReqAction As Boolean = True`
-2. You code written that returns a boolean (TRUE) if successful that can be called from within the `RunRequiredAction` Function.  _(See ObjectModel **Functions** for more details)_.
+2. You code written that returns a boolean (TRUE) if successful that can be called from within the `[RunRequiredAction](#RunRequiredAction)` Function.
 ***
 ### CanHideSource
 `Public Property Get CanHideSource() As Boolean`
@@ -55,19 +55,48 @@ Code can be executed as part of a package. There are 2 'types' of code a package
 `Public Property Let PackageResult(rslt As Variant)`
 
 `Public Property Get PackageResult() As Variant`
-
-
-Public Property Get IgnoreCleanup() As Boolean
-Public Property Let IgnoreCleanup(ignore As Boolean)
-
-
+***
+### Property Get Target() As Worksheet
 
 ***
+### Get TargetSheet() As Worksheet
+
+***
+### Property Get IgnoreCleanup() As Boolean
+
+***
+### Property Let IgnoreCleanup(ignore As Boolean)
+
+***
+### Property Get ProtectTargetSheet() As Boolean
+
+***
+
+
 ## Object Model **Functions**
 ***
 ### ExecuteCallByName
 
 ***
+### RunRequiredAction
+
+***
+### UnprotectSheets(ParamArray unprotSheets() As Variant)
+
+***
+### OnErrorRedirect(ErrorSheet As Worksheet)
+
+***
+### Function SetSourceSheet(srcSheet As Worksheet)
+
+***
+### Function SetTargetSheet(tarSheet As Worksheet)
+
+***
+
+
+
+
 
 
 
