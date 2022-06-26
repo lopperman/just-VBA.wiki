@@ -34,6 +34,7 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
 By default, this property is set to True. If True, and part of the pack includes navigating to a different worksheet, the `SourceSheet` will be hidden after the `Target` worksheet is activated.
 ***
 ### **ReturnResult**
+_See Also Functions --> ExecuteCallbyName_
 
 `Public Property Get ReturnResult() As Boolean`
 
@@ -51,9 +52,10 @@ Code can be executed as part of a package. There are 2 'types' of code a package
 ***
 ### PackageResult
 
-Public Property Let PackageResult(rslt As Variant)
+`Public Property Let PackageResult(rslt As Variant)`
 
-Public Property Get PackageResult() As Variant
+`Public Property Get PackageResult() As Variant`
+
 
 Public Property Get IgnoreCleanup() As Boolean
 Public Property Let IgnoreCleanup(ignore As Boolean)
