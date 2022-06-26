@@ -12,8 +12,10 @@ ABOUT pbPackage
 
 ***
 ### OnErrCancelNav
-        Public Property Get OnErrCancelNav() As Boolean
-        Public Property Let OnErrCancelNav(vl As Boolean)
+        Get OnErrCancelNav() As Boolean
+        Let OnErrCancelNav(vl As Boolean)
+If set to True (Default = False), any navigation to other Worksheets is cancelled.
+
 ***
 ###  ErrorSheet
         Get ErrorSheet() As Worksheet
