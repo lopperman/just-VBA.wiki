@@ -8,17 +8,19 @@ ABOUT pbPackage
 ## Object Model **Properties**
 ***
 ### ActionType
-`Public Property Let ActionType(InitAction As InitActionEnum)`
 
-`Public Property Get ActionType() As InitActionEnum`
+    `Let ActionType(InitAction As InitActionEnum)`
+
+    `Get ActionType() As InitActionEnum`
+
 
 Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
 ***
 ### BypassRequiredAction
 
-`Public Property Get BypassRequiredAction() As Boolean`
+    `Get BypassRequiredAction() As Boolean`
 
-`Public Property Let BypassRequiredAction(byPassReqActn As Boolean)`
+    `Let BypassRequiredAction(byPassReqActn As Boolean)`
 
 **NOTE: **_Using the 'BypassRequireidAction' is ignored unless both the following are true:_
 1. You have set the value of this Private Const in the pbPackage class equal to True:
@@ -27,9 +29,9 @@ Set Or Get the type of action that originated the package (iaAutoCode, iaEventRe
 2. You code written that returns a boolean (TRUE) if successful that can be called from within the `[RunRequiredAction](#RunRequiredAction)` Function.
 ***
 ### CanHideSource
-`Public Property Get CanHideSource() As Boolean`
+    `Get CanHideSource() As Boolean`
 
-`Public Property Let CanHideSource(vl As Boolean)`
+    `Let CanHideSource(vl As Boolean)`
 
 By default, this property is set to True. If True, and part of the pack includes navigating to a different worksheet, the `SourceSheet` will be hidden after the `Target` worksheet is activated.
 ***
