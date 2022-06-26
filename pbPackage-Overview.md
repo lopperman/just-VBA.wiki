@@ -36,8 +36,8 @@ By default, this property is set to True. If True, and part of the pack includes
 ### **ReturnResult**
 _See Also [ExecuteCallByName](#ExecuteCallByName)_
 
-        Public Property Get ReturnResult() As Boolean
-        Public Property Let ReturnResult(rtRslt As Boolean)
+        Get ReturnResult() As Boolean
+        Let ReturnResult(rtRslt As Boolean)
 
 Code can be executed as part of a package. There are 2 'types' of code a package can execute:  
 1. A Public Sub/Function that is defined in a public module.  
@@ -51,30 +51,28 @@ Code can be executed as part of a package. There are 2 'types' of code a package
 ***
 ### PackageResult
 
-`Public Property Let PackageResult(rslt As Variant)`
-
-`Public Property Get PackageResult() As Variant`
+        Let PackageResult(rslt As Variant)
+        Get PackageResult() As Variant
 ***
-### Property Get Target() As Worksheet
-
-***
-### Get TargetSheet() As Worksheet
+### Target 
+        Get Target() As Worksheet 
 
 ***
-### Property Get IgnoreCleanup() As Boolean
+### TargetSheet
+        Get TargetSheet() As Worksheet
 
 ***
-### Property Let IgnoreCleanup(ignore As Boolean)
-
+### IgnoreCleanup
+        Get IgnoreCleanup() As Boolean
+        Let IgnoreCleanup(ignore As Boolean)
 ***
-### Property Get ProtectTargetSheet() As Boolean
-
+### ProtectTargetSheet()
+         Get ProtectTargetSheet() As Boolean
 ***
-
-
 ## Object Model **Functions**
 ***
 ### ExecuteCallByName
+        Function ExecuteCallByName() As Boolean
 
 ***
 ### RunRequiredAction
@@ -83,9 +81,13 @@ Code can be executed as part of a package. There are 2 'types' of code a package
 ### UnprotectSheets(ParamArray unprotSheets() As Variant)
 
 ***
-### OnErrorRedirect(ErrorSheet As Worksheet)
+### OnErrorRedirect
+         OnErrorRedirect(ErrorSheet As Worksheet)
 
 ***
+### ErrorSheet
+        Get ErrorSheet() As Worksheet
+
 ### Function SetSourceSheet(srcSheet As Worksheet)
 
 ***
