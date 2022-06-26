@@ -14,9 +14,18 @@ ABOUT pbPackage
 
 Set Or Get the type of action that originated the package (iaAutoCode, iaEventResponse, iaButtonClick, iaManual)
 
-#### BypassRequiredActions
+#### BypassRequiredAction
 
 `Public Property Get BypassRequiredAction() As Boolean`
 
 `Public Property Let BypassRequiredAction(byPassReqActn As Boolean)`
+
+**NOTE: **_Using the 'BypassRequireidAction' is ignored unless both the following are true:_
+1. You have set the value of this Private Const in the pbPackage class equal to True:
+
+    `Private Const CanRunReqAction As Boolean = True`
+2. You code written that returns a boolean (TRUE) if successful that can be called from within the `RunRequiredAction` Function.  See ObjectModel **Functions** for more details.
+
+
+
 
