@@ -4,6 +4,11 @@ The purpose of this repository, it's sole reason for being here, is to share kno
 
 I've experimented create some custom frameworks and tools, and am open to discussion about them. If anyone would like to collaborate on this repo, Please message me in the discussions area.
 
+## [Check out the pbPicklist](##https://github.com/lopperman/VBA-pbUtil/blob/main/pbPicklist/pbPicklist2.xlsm)
+* Pushed out 7/3/2022
+![](pbPicklist/Media/pbPicklist-Info.png)
+
+
 ## [Click to View pbPackage Object Model](https://github.com/lopperman/VBA-pbUtil/wiki/pbPackage-Overview)
 
 Part of a custom framework that enables:
