@@ -49,19 +49,19 @@ There are 7 formats that can used to enable your program/worksheet to most optim
         pr_fullpbPickResult = 7
     End Enum
 
-*     prSingleKey - Provide the Key (hidden) as a Variant to the Function or Sub arguement (for 'plSingle' Mode)
+* prSingleKey - Provide the Key (hidden) as a Variant to the Function or Sub arguement (for 'plSingle' Mode)
 
-*     prSingleValue - Provides the Value (Visible) selected from the picklist (for 'plSingle' Mode)
+* prSingleValue - Provides the Value (Visible) selected from the picklist (for 'plSingle' Mode)
 
-*     prSingleKeyAndValueAsArray - Provides the Key and Value an array(1, 2), KEY=1, VALUE=2.
+* prSingleKeyAndValueAsArray - Provides the Key and Value an array(1, 2), KEY=1, VALUE=2.
 
-*     prKeysArray - Provides 1 or More Selected keys, in the form of an Array. (Only valid if the picklist is configured for multiple selections)
+* prKeysArray - Provides 1 or More Selected keys, in the form of an Array. (Only valid if the picklist is configured for multiple selections)
 
-*     prValuesArray - Provides 1 or More Selected values, in the form of an array. (Only valid if the picklist is configured for multiple selections)
+* prValuesArray - Provides 1 or More Selected values, in the form of an array. (Only valid if the picklist is configured for multiple selections)
 
-*     prKeysValuesArray - Includes all Keys and Values. -- Helpful if you reequire both for any particular workflow.
+* prKeysValuesArray - Includes all Keys and Values. -- Helpful if you reequire both for any particular workflow.
 
-*     pr_fullpbPickResult - When this option is used, it will pass reference of itself which includes all the values above (plSingleKey to prKeysValuesArray) . Although this can be helpful for certain situation, pbPickResult is an object - as such it cann be passed to a Method in a Public Module. See download file for more specifics about this Response Options
+* pr_fullpbPickResult - When this option is used, it will pass reference of itself which includes all the values above (plSingleKey to prKeysValuesArray) . Although this can be helpful for certain situation, pbPickResult is an object - as such it cann be passed to a Method in a Public Module. See download file for more specifics about this Response Options
 
 More detail is available on the Demo file, and there are a number of demos you can run and then review the code as well.
 
