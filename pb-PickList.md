@@ -21,6 +21,8 @@ The pbPicklist is a customized Excel Worksheet that enables users to:
 
 The design and formatting automatically adjust as the pbPIcklist is used.
 
+![](https://github.com/lopperman/VBA-pbUtil/blob/main/pbPicklist/Media/pbPicklist-Overview.png?raw=true)
+
 For 'Single' Item Mode, a choice can be selected by Double-Clicking the Item, or by Selecting the Item and then Pressing the OK Button.
 
 When 'Allow Multiple' is enabled, users select or deselect an item by double-clicking. An indicator show if an item is selected, and the current selection order. Order can be changed by deselecting and reselecting as needed.
