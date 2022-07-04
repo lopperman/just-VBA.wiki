@@ -8,7 +8,9 @@ There are questions, almost daily on the  [VBA subreddit r/VBA](https://www.redd
 
 Explicitly using `Copy, Paste, PasteSpecial` is extremely slow, and likely to introduce various unintended consequences when used on the `Range` object.
 
-The questions keep on coming, the answers -- some good, some not so good -- keep coming, and I feel like that particular type of question has a solution. Bits and pieces of that solution have been posted again and again and yet the questions keep on coming. I hope that what i'm building here, the 'VBA - CopyRight' can be a source of knowledge and best practices for any VBA-related 'copy paste' questions, as well as provide some utilities that can simplify solving some complex issues that can be experiences when try to move Excel Range Data from one place to another.
+The questions keep on coming, the answers -- some good, some not so good -- keep coming, and I feel like that particular type of question has a solution. Bits and pieces of that solution have been posted again and again and yet the questions keep on coming. I hope that what i'm building here, the VBA 'CopyRight' Library, can be a source of knowledge and best practices for any VBA-related 'copy paste' questions, as well as provide some utilities that can simplify solving some complex issues that can be experiences when try to move Excel Range Data from one place to another.
+
+If you have questions or any suggestions for features/options to include in this library, please use the [just-VBA discussion board.](https://github.com/lopperman/just-VBA/discussions/1#discussion-4166784)
 ***
 
 # CopyRight - RoadMap
