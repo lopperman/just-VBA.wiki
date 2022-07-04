@@ -4,7 +4,6 @@ _Release Information will be included here as releases become available_
 
 # Copy Right - Introduction
 
-***
 There are questions, almost daily on the  [VBA subreddit](https://www.reddit.com/r/vba/hot/) about copying and pasting in Excel.  It seems that these questions are mostly from people that are new to VBA who made a 'copy paste' Macro, and are now having problems modifying that macro (VBA code) to do other things.
 
 Explicitly using `Copy, Paste, PasteSpecial` is extremely slow, and likely to introduce various unintended consequences when used on the `Range` object.
@@ -14,7 +13,6 @@ The questions keep on coming, the answers -- some good, some not so good -- keep
 
 # CopyRight - RoadMap
 
-***
 **Enable Creation of Data and Formats FROM a SOURCE, TO a TARGET**
 
 * **SOURCE** _(May include 1 or more)_
