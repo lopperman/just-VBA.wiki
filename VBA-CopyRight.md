@@ -1,4 +1,6 @@
 _(Edited 2022JUL04)_
+_Release Information will be included here as releases become available_
+***
 ### Copy Right - Introduction
 ***
 There are questions, almost daily on the  [VBA subreddit](https://www.reddit.com/r/vba/hot/) about copying and pasting in Excel.  It seems that these questions are mostly from people that are new to VBA who made a 'copy paste' Macro, and are now having problems modifying that macro (VBA code) to do other things.
