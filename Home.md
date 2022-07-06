@@ -35,5 +35,5 @@ Part of a custom framework that enables:
 ![](https://github.com/lopperman/VBA-pbUtil/blob/main/wsBusyScreen/wsBusy_Info.png)
 
 ## pbDocumentCode
-** An Worksheet that analyzes, categorizes, and documents all the formulas in your workbook.  Even the hidden ones, on the 'VeryHidden' sheets, that you now know are a real thing.
+** An Worksheet that analyzes, categorizes, and documents all the formulas in your workbook.  Even the hidden ones, on the ['VeryHidden' sheets](https://docs.microsoft.com/en-us/office/troubleshoot/excel/hide-sheet-and-use-xlveryhidden), that you now know are a real thing.
 ![](https://github.com/lopperman/VBA-pbUtil/blob/main/DocumentCode/pbDocumentCode.png)
