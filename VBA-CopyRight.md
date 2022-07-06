@@ -27,48 +27,48 @@ If you're interested in collaborating on this project, please reach out today! Y
 
 **Enable Creation of Data and Formats FROM a SOURCE, TO a TARGET**
 
-## **COPY SOURCE** 
-###### A Single Area Range
-###### A Mutliple Area Range
-###### ListObject
-###### ListObject Column(s)
+### **COPY SOURCE** 
+* ###### A Single Area Range
+* ###### A Mutliple Area Range
+* ###### ListObject
+* ###### ListObject Column(s)
 
-## **COPY TARGET**
-###### A Single Area Range
-###### A Mutliple Area Range
-###### ListObject
-###### New ListObject
-###### ListObject Column(s)
-###### New ListObject Column(s)
-###### Existing or New Worksheet
-###### Existing or New Workbook
+### **COPY TARGET**
+* ###### A Single Area Range
+* ###### A Mutliple Area Range
+* ###### ListObject
+* ###### New ListObject
+* ###### ListObject Column(s)
+* ###### New ListObject Column(s)
+* ###### Existing or New Worksheet
+* ###### Existing or New Workbook
 
-## **COPY OPTIONS**
+### **COPY OPTIONS**
 
 #### (SPECIAL)
-###### Locked Properties
-###### Merged Cells
-###### Remove 'Empty' Rows
-###### Remove 'Empty' Columns
-###### Convert Source To Unique - By Row
-###### Convert Source To Unique - By Column
+* ###### Locked Properties
+* ###### Merged Cells
+* ###### Remove 'Empty' Rows
+* ###### Remove 'Empty' Columns
+* ###### Convert Source To Unique - By Row
+* ###### Convert Source To Unique - By Column
 
 #### (Format)
-######  Font Name
-######  Font Size
-######  Font Color
-######  Range Interior Color
-######  Range Borders
-######  Range Number Format
+* ######  Font Name
+* ######  Font Size
+* ######  Font Color
+* ######  Range Interior Color
+* ######  Range Borders
+* ######  Range Number Format
 
 #### (Data)
-###### Convert Formulas to Source Values
-###### Apply User Defined Formula to Target
-###### Apply User Defined Formula to Target, Then Convert to Values
+* ###### Convert Formulas to Source Values
+* ###### Apply User Defined Formula to Target
+* ###### Apply User Defined Formula to Target, Then Convert to Values
 
 #### (ListObjects)
-###### Define Name of Target ListObject
-###### Convert Source Range to Target ListObject
-###### Append Or Replace Full
-###### Append Or Replace ListColumn(s) 
+* ###### Define Name of Target ListObject
+* ###### Convert Source Range to Target ListObject
+* ###### Append Or Replace Full
+* ###### Append Or Replace ListColumn(s) 
 
