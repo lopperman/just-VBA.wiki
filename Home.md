@@ -1,8 +1,10 @@
 ### VBA Library - MAC and PC Compatible 
 
-The purpose of this repository, it's sole reason for being here, is to share knowledge and techniques with other, and incorporate feedback into new feature and optimizations.
+Some 'VBA Utility' modules, but this repo is focused on Creating Clean User Experiences with highly optimized code that run equally well whether on a MAC or a PC.
 
-I've experimented create some custom frameworks and tools, and am open to discussion about them. If anyone would like to collaborate on this repo, Please message me in the discussions area.
+Contains fully functional demos and examples for many features and concepts.
+
+I've experimented with creating some custom frameworks, open to discussion, collaboration.
 
 ## [Check out the pbPicklist](##https://github.com/lopperman/VBA-pbUtil/blob/main/pbPicklist/pbPicklist2.xlsm)
 * Pushed out 7/3/2022
