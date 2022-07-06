@@ -9,13 +9,14 @@ _Release Information will be included here as releases become available_
 
 # Copy Right - Introduction
 
-There are questions, almost daily on the  [VBA subreddit r/VBA](https://www.reddit.com/r/vba/hot/) about copying and pasting in Excel.  It seems that these questions are mostly from people that are new to VBA who made a 'copy paste' Macro, and are now having problems modifying that macro (VBA code) to do other things.
+There are daily questions, lots of of them, [here](https://www.reddit.com/r/vba/hot/) and [there](https://www.google.com/search?q=vba+copy+paste+site%3Astackoverflow.com) asking for help on how to 'Copy' and 'Paste' in Excel using VBA. My experience reading the questions and the answers that seem to be most common, is that the conventional method for Copying and Pasting in VBA uses patterns that originated from the Excel Macro Recorder, and are counter-intuitive and counter-productive to producing bug free performant copy-paste code. In other words, it appears there is an anti-pattern dominating these conversations, and therefore dominating VBA code.
 
-Explicitly using `Copy, Paste, PasteSpecial` is extremely slow, and likely to introduce various unintended consequences when used on the `Range` object.
+I've been thinking a while about adding some advanced 'copy paste' functions (see RoadMap below). These will come in AFTER the 'standard' copy and paste library is completed and released, and will include references, examples, documentation, and interactive demos.
 
-The questions keep on coming, the answers -- some good, some not so good -- keep coming, and I feel like that particular type of question has a solution. Bits and pieces of that solution have been posted again and again and yet the questions keep on coming. I hope that what i'm building here, the VBA 'CopyRight' Library, can be a source of knowledge and best practices for any VBA-related 'copy paste' questions, as well as provide some utilities that can simplify solving some complex issues that can be experiences when try to move Excel Range Data from one place to another.
+If you have questions or any suggestions for features in this library, please use the [just-VBA discussion board.](https://github.com/lopperman/just-VBA/discussions/1#discussion-4166784). 
 
-If you have questions or any suggestions for features/options to include in this library, please use the [just-VBA discussion board.](https://github.com/lopperman/just-VBA/discussions/1#discussion-4166784)
+If you're interested in collaborating on this project, please reach out today! You can also hit me up on [reddit](https://www.reddit.com/user/ITFuture). QA and Tech Writer help would also be appreciated.
+
 ***
 
 # CopyRight - RoadMap
