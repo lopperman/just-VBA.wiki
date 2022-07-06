@@ -1,7 +1,7 @@
 # VBA Library - MAC and PC Compatible 
 
 ***
-## Current Active Project: VBA CopyRight 
+## Current Active Project: [VBA CopyRight](https://github.com/lopperman/just-VBA/wiki/VBA-CopyRight) 
 Currently working on a library for all things 'copy/paste', check out the [Wiki page](https://github.com/lopperman/just-VBA/wiki/VBA-CopyRight)
 ***
 
