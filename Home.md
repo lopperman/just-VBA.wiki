@@ -1,4 +1,10 @@
-### VBA Library - MAC and PC Compatible 
+# VBA Library - MAC and PC Compatible 
+
+***
+## Current Active Project: VBA CopyRight 
+Currently working on a library for all things 'copy/paste', check out the [Wiki page](https://github.com/lopperman/just-VBA/wiki/VBA-CopyRight)
+***
+
 
 Some 'VBA Utility' modules, but this repo is focused on Creating Clean User Experiences with highly optimized code that run equally well whether on a MAC or a PC.
 
