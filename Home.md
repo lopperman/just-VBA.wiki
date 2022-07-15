@@ -1,9 +1,8 @@
 # VBA Library - MAC and PC Compatible 
 
 ***
-![](https://github.com/lopperman/just-VBA/blob/main/Misc/vbaCopyRight.png)
-
 ## Current Active Project: [VBA CopyRight](https://github.com/lopperman/just-VBA/wiki/VBA-CopyRight) 
+![](https://github.com/lopperman/just-VBA/blob/main/Misc/vbaCopyRight.png)
 Currently working on a library for all things 'copy/paste', check out the [Wiki page](https://github.com/lopperman/just-VBA/wiki/VBA-CopyRight)
 ***
 
