@@ -14,7 +14,6 @@ Contains fully functional demos and examples for many features and concepts.
 I've experimented with creating some custom frameworks, open to discussion, collaboration.
 
 ## [Check out the Eventless Addin](##https://github.com/lopperman/just-VBA/tree/main/EventlessAddIn)
-* Pushed out 8/22/2022
 ![](https://github.com/lopperman/just-VBA/blob/main/EventlessAddIn/eventlessAddin.png?raw=true)
 ***
 
