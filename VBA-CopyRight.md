@@ -1,4 +1,4 @@
-_(Edited 2022JUL05)_
+_(Edited 2022Sep05)_
 _Release Information will be included here as releases become available_
 
 ![](https://github.com/lopperman/just-VBA/blob/main/Misc/vbaCopyRight.png)
