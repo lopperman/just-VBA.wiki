@@ -34,7 +34,7 @@ Part of a custom framework that enables:
 ![](https://github.com/lopperman/VBA-pbUtil/blob/main/pbPackage/pbPackageR1.png)
 
 ## [wsBusy](https://github.com/lopperman/just-VBA/tree/main/wsBusyScreen)
-**An Worksheet that informs users the app is busy, while lacking controls that would possibly interfere with the app.**
+**A Worksheet that informs users the app is busy, while lacking controls that would possibly interfere with the app.**
 
 ![](https://github.com/lopperman/VBA-pbUtil/blob/main/wsBusyScreen/wsBusy_Info.png)
 
