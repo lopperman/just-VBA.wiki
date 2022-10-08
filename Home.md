@@ -13,6 +13,11 @@ Contains fully functional demos and examples for many features and concepts.
 
 I've experimented with creating some custom frameworks, open to discussion, collaboration.
 
+## [Hash table demo](##https://github.com/lopperman/just-VBA/tree/main/HashtableDemo)
+![](https://github.com/lopperman/just-VBA/blob/main/HashtableDemo/fastHash.png?raw=true)
+***
+
+
 ## [Check out the Eventless Addin](##https://github.com/lopperman/just-VBA/tree/main/EventlessAddIn)
 ![](https://github.com/lopperman/just-VBA/blob/main/EventlessAddIn/eventlessAddin.png?raw=true)
 ***
