@@ -1,6 +1,9 @@
 # VBA Library - MAC and PC Compatible 
 
 ***
+## [Latest Upload: Custom Hash table Vs. Dictionary](https://github.com/lopperman/just-VBA/tree/main/DictionaryVsHashTable)
+![](https://github.com/lopperman/just-VBA/blob/main/DictionaryVsHashTable/hashVsDict1.png?raw=true)
+***
 ## Current Active Project: [VBA CopyRight](https://github.com/lopperman/just-VBA/wiki/VBA-CopyRight) 
 ![](https://github.com/lopperman/just-VBA/blob/main/Misc/vbaCopyRight.png)
 Currently working on a library for all things 'copy/paste', check out the [Wiki page](https://github.com/lopperman/just-VBA/wiki/VBA-CopyRight)
