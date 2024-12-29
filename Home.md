@@ -2,6 +2,8 @@
 
 ***
 ## [VBE-Tools](https://github.com/lopperman/just-VBA/tree/main/VBE-Tools)
+#### The VBEUtil-v1-XXX.xlsm file has all the utility code I've ever created.  Documentation and sample worksheets are under development, however all code is functional and 100% MAC and PC compatible.
+
 ![](https://github.com/lopperman/just-VBA/blob/main/VBE-Tools/VBE-tools.png?raw=true)
 ![](https://github.com/lopperman/just-VBA/blob/main/VBE-Tools/VBE-tools-basics.png?raw=true)
 ***
