@@ -1,7 +1,13 @@
 # VBA Library - MAC and PC Compatible 
 
 ***
-## [Latest Upload: Custom Hash table Vs. Dictionary](https://github.com/lopperman/just-VBA/tree/main/DictionaryVsHashTable)
+## [VBE-Tools](https://github.com/lopperman/just-VBA/tree/main/VBE-Tools)
+![](https://github.com/lopperman/just-VBA/blob/main/VBE-Tools/VBE-tools.png?raw=true)
+![](https://github.com/lopperman/just-VBA/blob/main/VBE-Tools/VBE-tools-basics.png?raw=true)
+***
+
+***
+## [Custom Hash table Vs. Dictionary](https://github.com/lopperman/just-VBA/tree/main/DictionaryVsHashTable)
 ![](https://github.com/lopperman/just-VBA/blob/main/DictionaryVsHashTable/hashVsDict1.png?raw=true)
 ***
 ## Current Active Project: [VBA CopyRight](https://github.com/lopperman/just-VBA/wiki/VBA-CopyRight) 
